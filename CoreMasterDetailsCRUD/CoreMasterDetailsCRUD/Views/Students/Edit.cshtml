@@ -1,0 +1,110 @@
+﻿@model StudentViewModel
+@{
+    ViewData["Title"] = "Edit";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Edit Student</h1>
+<form id="editForm" asp-action="Edit" enctype="multipart/form-data">
+    <div class="row">
+        <div class="text-danger" asp-validation-summary="ModelOnly"></div>
+        <div class="col-md-6">
+            <h4>Student Information</h4>
+            <input type="hidden" name="StudentId" value="@Model.StudentId" />
+            <input type="hidden" name="OldImageUrl" value="@Model.ImageUrl" />
+            <div class="form-group">
+                <label asp-for="StudentName" class="control-label"></label>
+                <input asp-for="StudentName" class="form-control" />
+                <span asp-validation-for="StudentName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="AdmissionDate" class="control-label"></label>
+                <input asp-for="AdmissionDate" class="form-control" />
+                <span asp-validation-for="AdmissionDate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="MobileNo" class="control-label"></label>
+                <input asp-for="MobileNo" class="form-control" />
+                <span asp-validation-for="MobileNo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="RegistrationFee" class="control-label"></label>
+                <input asp-for="RegistrationFee" class="form-control" />
+                <span asp-validation-for="RegistrationFee" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="IsEnrolled" />
+                    @Html.DisplayNameFor(m => m.IsEnrolled)
+                </label>
+            </div>
+            <div class="form-group">
+                <label asp-for="CourseId" class="control-label"></label>
+                <select asp-for="CourseId" class="form-control" asp-items="@(new SelectList (Model.Courses,"CourseId","CourseName"))">
+                    <option value="0">--Select Course--</option>
+                </select>
+                <span asp-validation-for="CourseId" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-2 mt-2">
+                <img id="imageFile" src="@Url.Content("~/images/"+Model.ImageUrl)" alt="image" width="100" /><br />
+                @Html.LabelFor(model => model.ProfileFile, htmlAttributes: new { @class = "control-label col-md-3" })
+                <input onchange="readUrl(this)" type="file" name="ProfileFile" id="ProfileFile" class="invisible" />
+            </div>
+        </div>
+        <div class="col-md-6">
+            <h4>Module Information</h4>
+            <button type="button" class="btn btn-warning mb-2" style="text-align:center" onclick="AddModule()">Add Module</button>
+            <div id="modulesContainer">
+                @Html.Partial("_AddModules", Model.Modules)
+            </div>
+        </div>
+    </div>
+    <div class="form-group float-end mb-2">
+        <input type="submit" value="Edit" class="btn btn-success" />
+        <a asp-action="Index" asp-controller="Students" class="btn btn-info">Back to List</a>
+    </div>
+</form>
+
+<script>
+    function readUrl(i) {
+        if (i.files && i.files[0]) {
+            var reader = new FileReader();
+            reader.onload = function (e) {
+                $("#imageFile").attr('src', e.target.result)
+            }
+            reader.readAsDataURL(i.files[0]);
+        }
+    }
+    function deleteRow(btn) {
+        $(btn).closest('tr').remove();
+        updateCourseModuleIndex();
+    }
+    function AddModule() {
+        var lastIndex = parseInt($('#HIndex').val());
+        var newRow = `<tr>
+                <td>
+                    <input type="text" value="" class="form-control" name="Modules[${lastIndex}].ModuleName" />
+                </td>
+                <td>
+                    <input type="text" value="" class="form-control" name="Modules[${lastIndex}].Duration" />
+                </td>
+                <td>
+                    <button onclick="deleteRow(this)" type="button" class="btn btn-danger">Delete</button>
+                </td>
+            </tr>`
+        $("#ExTable tbody").append(newRow);
+        $('#HIndex').val(lastIndex + 1);
+        updateCourseModuleIndex();
+    }
+    function updateCourseModuleIndex() {
+        $("#ExTable tbody tr").each(function (index) {
+            $(this).find("input[name^='Modules']").each(function () {
+                var name = $(this).attr("name");
+                name = name.replace(/Modules\[\d+\]/, "Modules[" + index + "]");
+                $(this).attr("name", name)
+            })
+        })
+    }
+
+</script>
+

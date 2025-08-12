@@ -1,0 +1,454 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\service\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\service\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\models\\viewmodels\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\models\\viewmodels\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\contracts\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\contracts\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\models\\module.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\models\\module.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\models\\coremasterdetailfahimdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\models\\coremasterdetailfahimdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\models\\modelbuilderextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\models\\modelbuilderextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\views\\shared\\components\\headcount\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\views\\shared\\components\\headcount\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\views\\shared\\_addmodules.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\views\\shared\\_addmodules.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\models\\courseheadcount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\models\\courseheadcount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\models\\viewmodels\\aggregrateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\models\\viewmodels\\aggregrateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\viewcomponents\\headcountviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\viewcomponents\\headcountviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|d:\\fahim\\isdb_bisew\\teamproject_coreapi\\latest25\\industrylevel\\codefirstcoremasterdetailscrud\\coremasterdetailscrud\\coremasterdetailscrud\\migrations\\coremasterdetailfahimdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8495C9F-5C7D-4911-ADF0-47A7EC85DD3B}|CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD.csproj|solutionrelative:coremasterdetailscrud\\migrations\\coremasterdetailfahimdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentViewModel.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\ViewModels\\StudentViewModel.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Models\\ViewModels\\StudentViewModel.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\ViewModels\\StudentViewModel.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Models\\ViewModels\\StudentViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T12:09:16.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-06T10:32:34.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Controllers\\StudentsController.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAuwHEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T09:06:43.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Contracts\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Contracts\\IStudentRepository.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Contracts\\IStudentRepository.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Contracts\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T12:11:25.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Service\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Service\\StudentRepository.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Service\\StudentRepository.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Service\\StudentRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwEUAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T12:11:35.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAiwCsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T09:05:04.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Program.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Program.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Program.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T12:09:09.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Module.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\Module.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Models\\Module.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\Module.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Models\\Module.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T09:46:07.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-04T12:09:30.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CoreMasterDetailFahimDbContext.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\CoreMasterDetailFahimDbContext.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Models\\CoreMasterDetailFahimDbContext.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\CoreMasterDetailFahimDbContext.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Models\\CoreMasterDetailFahimDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAwAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T13:01:25.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\appsettings.json",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\appsettings.json",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\appsettings.json",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-05T11:57:07.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ModelBuilderExtension.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\ModelBuilderExtension.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Models\\ModelBuilderExtension.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\ModelBuilderExtension.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Models\\ModelBuilderExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T09:47:31.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Models\\Student.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\Student.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T09:45:21.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Models\\Course.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\Course.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T09:45:44.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Students\\Index.cshtml",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Views\\Students\\Index.cshtml",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Students\\Index.cshtml",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Views\\Students\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-05T11:49:29.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_AddModules.cshtml",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Shared\\_AddModules.cshtml",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Views\\Shared\\_AddModules.cshtml",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Shared\\_AddModules.cshtml",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Views\\Shared\\_AddModules.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-04T12:55:52.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Students\\Create.cshtml",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Views\\Students\\Create.cshtml",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Students\\Create.cshtml",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Views\\Students\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-04T12:07:38.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Students\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Views\\Students\\Edit.cshtml",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Students\\Edit.cshtml",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Views\\Students\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-05T12:08:09.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-06T10:10:06.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-06T09:16:12.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Shared\\Components\\HeadCount\\Default.cshtml",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Views\\Shared\\Components\\HeadCount\\Default.cshtml",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Views\\Shared\\Components\\HeadCount\\Default.cshtml",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Views\\Shared\\Components\\HeadCount\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-06T08:47:41.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CourseHeadCount.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\CourseHeadCount.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Models\\CourseHeadCount.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\CourseHeadCount.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Models\\CourseHeadCount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T12:52:50.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AggregrateViewModel.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\ViewModels\\AggregrateViewModel.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Models\\ViewModels\\AggregrateViewModel.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Models\\ViewModels\\AggregrateViewModel.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Models\\ViewModels\\AggregrateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T09:00:31.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HeadCountViewComponent.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\ViewComponents\\HeadCountViewComponent.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\ViewComponents\\HeadCountViewComponent.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\ViewComponents\\HeadCountViewComponent.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\ViewComponents\\HeadCountViewComponent.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T12:54:39.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "libman.json",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\libman.json",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\libman.json",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\libman.json",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\libman.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-06T10:33:23.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CoreMasterDetailFahimDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Migrations\\CoreMasterDetailFahimDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "CoreMasterDetailsCRUD\\Migrations\\CoreMasterDetailFahimDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\Fahim\\IsDB_BISEW\\TeamProject_CoreAPI\\Latest25\\IndustryLevel\\CodeFirstCoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\CoreMasterDetailsCRUD\\Migrations\\CoreMasterDetailFahimDbContextModelSnapshot.cs",
+              "RelativeToolTip": "CoreMasterDetailsCRUD\\Migrations\\CoreMasterDetailFahimDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T13:01:37.456Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

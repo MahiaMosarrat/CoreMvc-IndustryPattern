@@ -1,0 +1,10 @@
+wwwroot\bootstrap\css\bootstrap.min.css
+wwwroot\bootstrap\js\bootstrap.min.js
+wwwroot\images\3f2743a7-f1cb-4ae2-a2af-7f9e1a075c4d_images.jpg
+wwwroot\images\49af6c92-8618-4272-ac70-58d225ee9a21_Male_images.png
+wwwroot\images\60270331-b7e8-42b3-a5c0-5e0f91711129_noimage.jpg
+wwwroot\images\9b81d664-62af-4cbf-931f-416ad76841a9_images.jpg
+wwwroot\images\fd351c46-f692-44b8-8d7d-121b1ffa04cd_female_girl_wifn_ico15.png
+wwwroot\images\img.jpg
+wwwroot\images\noimage.png
+wwwroot\jquery\jquery.min.js
